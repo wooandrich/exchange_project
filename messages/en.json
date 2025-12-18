@@ -1,0 +1,32 @@
+{
+  "Home": {
+    "title": "Exchange Rate Converter",
+    "subtitle": "Real-time currency exchange rates",
+    "amount": "Amount",
+    "from": "From Currency",
+    "to": "To Currency",
+    "convert": "Convert",
+    "result": "Conversion Result",
+    "rate": "Exchange Rate",
+    "lastUpdated": "Last Updated",
+    "popular": "Popular Currencies"
+  },
+  "Currency": {
+    "USD": "US Dollar",
+    "EUR": "Euro",
+    "JPY": "Japanese Yen",
+    "GBP": "British Pound",
+    "CNY": "Chinese Yuan",
+    "KRW": "Korean Won",
+    "AUD": "Australian Dollar",
+    "CAD": "Canadian Dollar",
+    "CHF": "Swiss Franc",
+    "HKD": "Hong Kong Dollar"
+  },
+  "Common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "language": "Language"
+  }
+}
